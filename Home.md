@@ -1,31 +1,20 @@
+<details>
+  <summary>
+    <font style="color:#2175c7">
+      <b>001-linux</b> 
+    </font> 
+    &nbsp; | &nbsp; 
+    Модуль ядра системы с окружением 
+    &nbsp; | &nbsp; 
+    <span class="mdi mdi-download mdi-18px"></span> 
+    <a href=https://repo.ublinux.ru/2204/modules/x86_64/ubm-001-linux-5.17.6-2-x86_64.pkg.tar.zst> Скачать</a>
+  </summary>
 
-## {.unlisted .unnumbered}
+  Название пакета    | Описание
+-------------    | -------------
+**linux-headers**  | Headers and scripts for building modules for the Meta linux kernel, modules, headers and documentation for the kernel UBLinux kernel
+**linux-ublinux**  | Headers and scripts for building modules for the UBLinux kernel
+**pahole**  | Pahole and other DWARF utils
+**ubm-002-linux-headers**  | UBLinux module headers and scripts for building modules for the Meta UBlinux kernel, modules, headers and documentation
 
-- [<i class="mdi mdi-download-box mdi-18px"></i> ubm-drv-xerox](https://repo.ublinux.ru/2204/modules/x86_64/)
-{.links-list}
-
-## Tab{.tabset}
-### Описание
-Описание пакета содержащего модуль
-### Пакет
-Имя пакета:
-- **[ubm-001-linux](https://repo.ublinux.ru/2204/modules/x86_64/)**
-
-Зависимости пакета:
-- **[ubm-002]()** - Описание примера зависимости №1
-- **[ubm-003]()** - Описание примера зависимости №1
-
-### Модуль
-Имя модуля:
-- **[001-linux.ubm](https://download.ublinux.ru/distrib/2204/ublinux_db/base/)**
-
-Зависимости модуля:
-- **[002-linux.ubm]()** - Описание примера зависимости №1
-- **[003-linux.ubm]()** - Описание примера зависимости №1
-
-### Пакеты модуля
-Пакет | Что-нибудь | Описание |
-:---- | :---- | :---- |
-*курсив* | `выделить` | **жирно**
-[mc]() | + | Описание пакета
-[base]() | + | Описание пакета
+</details>
